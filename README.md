@@ -5,6 +5,7 @@
 - 기간: 2026.11 (3인 팀 프로젝트, 2026.11.14 실제 미로 주행 시연)
 - MCU / 툴: STM32F411RE (NUCLEO-F411RE), STM32CubeIDE, STM32 HAL, FreeRTOS (CMSIS-RTOS v1), C
 - 부품: HC-SR04 초음파 센서 x3, L298N 모터 드라이버, DC 모터 x4 (4륜), HC-06 블루투스 모듈, 버튼 x3
+- 발표 자료: [docs/stm32-rc-maze-freertos_presentation.pdf](docs/stm32-rc-maze-freertos_presentation.pdf)
 
 <img src="docs/board.jpg" width="420"> <img src="docs/maze_demo.jpg" width="250">
 
